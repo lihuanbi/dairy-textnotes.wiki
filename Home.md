@@ -1,12 +1,14 @@
 Welcome to the dairy-textnotes wiki!
 # 一. 相关知识
 
+
 (1)规定段落中的文本不进行换行
 
 p
   {
   white-space: nowrap
   }
+
 
 ### 可能的取值以及描述
 
@@ -19,6 +21,7 @@ inherit     规定应该从父元素继承 white-space 属性的值。
 
 ***
 
+
 ## (2)多余文字用省略号代替
 
 div.test
@@ -26,11 +29,13 @@ div.test
 text-overflow:ellipsis;
 }
 
+
 ### 可能的取值以及描述：
 
 clip        修剪文本。   
 ellipsis    显示省略符号来代表被修剪的文本。
 string      使用给定的字符串来代表被修剪的文本。  
+
 
 ## # 二.示例代码
 <!DOCTYPE html>
