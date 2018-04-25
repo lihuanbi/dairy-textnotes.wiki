@@ -25,55 +25,48 @@ div.test
 {
 text-overflow:ellipsis;
 }
-1
-2
-3
-4
+
 ### 可能的取值以及描述：
 
 clip        修剪文本。   
 ellipsis    显示省略符号来代表被修剪的文本。
 string      使用给定的字符串来代表被修剪的文本。  
-1
-2
-3
-4
+
 ## # 二.示例代码
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="GBK"></meta>
 
-1. <!DOCTYPE html>
-1. <html>
-1.     <head>
-1.         <meta charset="GBK"></meta>
+        <style type="text/css">
+             /*
+             /*当行文字*/
+             #testDIV{
+                    width:100px;
+                    height:50px;
+                    overflow: hidden;
+                    text-overflow: ellipsis;
+                    white-space: nowrap;
+                    border:1px solid #ddd;
+             }*/
 
-1.         <style type="text/css">
-1.              /*
-1.              /*当行文字*/
-1.              #testDIV{
-1.                     width:100px;
-1.                     height:50px;
-1.                     overflow: hidden;
-1.                     text-overflow: ellipsis;
-1.                     white-space: nowrap;
-1.                     border:1px solid #ddd;
-1.              }*/
+             /*多行文字*/
+             #testDIV{
+                    border:1px solid #ddd;
+                    width: 200px;
+                    word-break: break-all;
+                    text-overflow: ellipsis;
+                    display: -webkit-box; /** 将对象作为伸缩盒子模型显示 **/
+                    -webkit-box-orient: vertical; /** 设置或检索伸缩盒对象的子元素的排列方式 **/
+                    -webkit-line-clamp: 3; /** 显示的行数 **/
+                    overflow: hidden;  /** 隐藏超出的内容 **/
+             }
+        </style>
+    </head>
 
-1.              /*多行文字*/
-1.              #testDIV{
-1.                     border:1px solid #ddd;
-1.                     width: 200px;
-1.                     word-break: break-all;
-1.                     text-overflow: ellipsis;
-1.                     display: -webkit-box; /** 将对象作为伸缩盒子模型显示 **/
-1.                     -webkit-box-orient: vertical; /** 设置或检索伸缩盒对象的子元素的排列方式 **/
-1.                     -webkit-line-clamp: 3; /** 显示的行数 **/
-1.                     overflow: hidden;  /** 隐藏超出的内容 **/
-1.              }
-1.         </style>
-1.     </head>
-
-1.     <body>
-1.          <div id="testDIV" >
-1.             点击啦啦啦啦啦了绿绿绿啦啦啦啦啦了绿绿的哈哈哈哈哈jk道具哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈
-1.          </div>
-1.     </body>
-1. </html
+    <body>
+         <div id="testDIV" >
+            点击啦啦啦啦啦了绿绿绿啦啦啦啦啦了绿绿的哈哈哈哈哈jk道具哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈
+         </div>
+    </body>
+</html>
